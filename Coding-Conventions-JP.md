@@ -45,7 +45,7 @@ private int userId;
 | - | - |
 |---|---|
 |Begin|End|
-|Load|Save/Store [*1](*1)|
+|Load|Save/Store [*1](Coding-Conventions-JP*1)|
 |Get|Set|
 |Create|Destroy|
 
